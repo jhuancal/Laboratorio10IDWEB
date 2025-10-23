@@ -1,0 +1,358 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes aparecer {
+    to { opacity: 1; }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes aparecerEscalonado {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+html, body {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.navbar {
+    background-color: #222;
+    padding: 1rem 0;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.nav-list a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-list a:hover {
+    color: #00bcd4;
+}
+
+.contenido-principal {
+    flex: 1;
+    text-align: center;
+}
+
+.titulo-principal {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #222;
+}
+
+.subtitulo {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.caracteristicas {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.boton-caracteristica {
+    padding: 0.8rem 1.5rem;
+    border: none;
+    background-color: #00bcd4;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.boton-caracteristica:hover {
+    background-color: #0097a7;
+}
+
+.pie-pagina {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.9rem;
+}
+
+.bienvenida {
+    background-color: greenyellow;
+}
+
+.titulo-izquierda {
+    text-align: left;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #222;
+    padding-left: 2rem;
+}
+
+.descripcion-servicios {
+    text-align: left;
+    padding: 0 2rem 2rem 2rem;
+    color: #555;
+    font-size: 1rem;
+}
+
+.lista-proyectos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.boton-proyecto {
+    width: 80%;
+    padding: 1rem;
+    border: none;
+    background-color: #4caf50;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 0.3s ease;
+}
+
+.boton-proyecto:hover {
+    background-color: #388e3c;
+}
+
+.formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 80%;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.formulario-contacto label {
+  font-weight: bold;
+  color: #333;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.boton-enviar {
+  padding: 0.8rem 1.5rem;
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.boton-enviar:hover {
+  background-color: #0097a7;
+}
+
+.boton-caracteristica,
+.boton-proyecto,
+.boton-enviar {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.boton-caracteristica:hover,
+.boton-proyecto:hover,
+.boton-enviar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.contenido-principal > section {
+  opacity: 0;
+  animation: aparecer 0.8s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.boton-transicion {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  background-color: #ff9800;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-top: 2rem;
+}
+
+.boton-transicion:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.animacion-slide {
+  animation: slideInLeft 0.5s ease-in-out;
+}
+
+.boton-proyecto {
+  opacity: 0;
+  animation: aparecerEscalonado 0.6s ease forwards;
+}
+
+.boton-proyecto:nth-child(1) {
+  animation-delay: 0.2s;
+}
+
+.boton-proyecto:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.boton-proyecto:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+.boton-proyecto:nth-child(4) {
+  animation-delay: 0.8s;
+}
+
+
+
+
+
+.descripcion-bienvenida {
+  text-align: center;
+  max-width: 800px;
+  margin: 1rem auto 2rem;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.caracteristicas-fichas {
+  position: relative;
+  height: 250px;
+  margin-bottom: 3rem;
+}
+
+.ficha {
+  position: absolute;
+  width: 400px;
+  height: 250px;
+  cursor: pointer;
+  animation: aparecer 0.6s ease forwards;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+  z-index: 1;
+}
+
+.ficha img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.ficha:hover {
+  transform: scale(1.05);
+}
+
+.etiqueta {
+  position: absolute;
+  bottom: 110px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #00bcd4;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  pointer-events: none;
+}
+
+.ficha-izquierda {
+  left: -200px;
+  animation: encajarIzquierda 0.8s ease forwards;
+  animation-delay: 0.2s;
+  z-index: 2;
+}
+
+.ficha-centro {
+  left: calc(50% - 200px);
+  z-index: 3;
+}
+
+.ficha-derecha {
+  right: -200px;
+  animation: encajarDerecha 0.8s ease forwards;
+  animation-delay: 0.2s;
+  z-index: 2;
+}
+
+@keyframes encajarIzquierda {
+  to {
+    left: calc(50% - 508px);
+  }
+}
+
+@keyframes encajarDerecha {
+  to {
+    right: calc(50% - 506px);
+  }
+}
+
+@keyframes aparecer {
+  to {
+    opacity: 1;
+  }
+}
+

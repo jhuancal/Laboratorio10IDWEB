@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos | CodexNova</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="portafolio.html">Portafolio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="contenido-principal">
+        <section class="seccion-contacto">
+            <h1 class="titulo-izquierda">Contactos</h1>
+            <p class="descripcion-servicios">
+                ¿Tienes un proyecto en mente o deseas más información? En <strong>CodexNova</strong> estamos listos para ayudarte. Completa el formulario y nos pondremos en contacto contigo lo antes posible.
+            </p>
+
+            <form class="formulario-contacto">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                <button type="submit" class="boton-enviar">Enviar</button>
+            </form>
+        </section>
+    </main>
+    <footer class="pie-pagina">
+        <p>©2025 CodexNova</p>
+    </footer>
+</body>
+</html>
